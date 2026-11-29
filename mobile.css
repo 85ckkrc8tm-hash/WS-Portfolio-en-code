@@ -1,26 +1,8 @@
-.nom {
-    position: fixed;
-    inset: 15px 0 auto 0;
-    width: 100%;
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
-    pointer-events: none;
-    mix-blend-mode: difference;
-}
-
-.nom a {
-    display: block;
-    pointer-events: auto;
-}
 
 .nom img {
-    display: block;
-    width: 400px;
+    width: 160px;
     height: auto;
-    filter: invert(1);
+    padding: 0 100px 10px 100px;
 }
 
 body {
@@ -31,9 +13,9 @@ body {
 .active.boite { display: none; }
 .informations { text-align:center; margin: 0 20px 30px 20px; }
 .projet { grid-template-columns: 1fr; }
-.informations { position: static; padding: 100px 20px 30px; }
-.galerie { gap: 30px; }
-.galerie { margin-top: 20px;}
+.informations { position: static; padding: 95px 20px 0px; }
+.galerie { gap: 20px; }
+.galerie { margin-top: 0px;}
 .project img:hover {
   opacity: 100%;
 }
