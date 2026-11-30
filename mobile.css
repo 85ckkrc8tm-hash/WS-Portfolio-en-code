@@ -16,6 +16,7 @@ body {
 .informations { position: static; padding: 95px 20px 0px; }
 .galerie { gap: 20px; }
 .galerie { margin-top: 0px;}
+.galerie img, video {width:100%}
 .project img:hover {
   opacity: 100%;
 }
@@ -52,4 +53,45 @@ body {
     height: auto;
     position: relative;
     z-index: auto;
+}
+
+
+.row {
+  height: auto;
+}
+.row-1 {
+  flex-wrap: wrap;
+}
+.cell {
+  height: var(--cell-h);
+}
+
+/* Ligne 1 : le nom, pleine largeur */
+.c-name {
+  flex-basis: 100%;
+  --fs: 12vw;
+  --cell-h: 10.5vw;
+}
+
+/* Ligne 2 : About / Mail / LinkedIn / IG */
+.row-1 .cell:not(.c-name) {
+  flex-basis: 1px;   /* voir note ci-dessous */
+  --fs: 8vw;
+  --cell-h: 8,5vw;
+}
+
+/* Ligne 3 : All projects / Photography / Graphic design */
+.row-2 .cell {
+  --fs: 5vw;
+  --cell-h: 6vw;
+}
+
+/* Ligne 4 : tagline un peu plus haute pour rester lisible */
+.tagline {
+  height: 5vw;
+  line-height: 5vw;
+}
+
+.projects {
+  padding-top: 32vw;
 }
