@@ -101,12 +101,12 @@ body {
 }
 
 .c-name     { --w: 16; background: #ffed00; color: #000; }
-.c-about    { --w: 6;  background: #a266a8; color: #a10684; }
+.c-about    { --w: 6;  background: #f85f13; color: #a10684; }
 .c-mail     { --w: 5;  background: #45b83b; color: #fff; }
 .c-in       { --w: 9;  background: #55c1f0; color: #353d91; }
 .c-ig       { --w: 3;  background: #353d91; color: #e6007e; }
 .c-projects { --w: 12; background: #353d91; color: #45b83b; }
-.c-photo    { --w: 11; background: #f85f13; color: #d2151b; }
+.c-photo    { --w: 11; background: #e6007e; color: #ffed00; }
 .c-graphic  { --w: 14; background: #a10684; color: #24cec3; }
 
 /* Ligne 3 */
@@ -166,7 +166,7 @@ body {
 .site-header .c-in:hover      { color: #353d91; }
 .site-header .c-ig:hover      { color: #e6007e; }
 .site-header .c-projects:hover { color: #45b83b; }
-.site-header .c-photo:hover   { color: #d2151b; }
+.site-header .c-photo:hover   { color: #ffed00; }
 .site-header .c-graphic:hover { color: #24cec3; }
 
 
@@ -351,9 +351,10 @@ header {
 
 .informations h3 {
   font-family: Garamond;
-  font-style: italic;
+  font-weight: normal;
+  font-style: normal;
   font-size: 18px;
-  margin: 0 0 20px 0;
+  margin: 0px 0 20px 0;
 }
 
 
@@ -363,12 +364,19 @@ header {
   position: fixed;
 }
 
+.informations h7 {
+  font-family: Garamond;
+  font-style: italic;
+  font-size: 18px;
+  margin: 0px 0 20px 0;
+}
+
+
 .informations img {
-  margin-top: 200px;
+  margin-top: 160px;
   margin-bottom: 40px;
   width: 150px;
   height: auto;
-
 }
 
 .informations h6 {

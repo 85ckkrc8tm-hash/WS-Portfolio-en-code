@@ -11,7 +11,7 @@ body {
 
 .boite { display: none; }
 .active.boite { display: none; }
-.informations { text-align:center; margin: 0 20px 30px 20px; }
+.informations { text-align:center; margin: 60px 20px 30px 20px; }
 .projet { grid-template-columns: 1fr; }
 .informations { position: static; padding: 95px 20px 0px; }
 .galerie { gap: 20px; }
@@ -94,4 +94,11 @@ body {
 
 .projects {
   padding-top: 32vw;
+}
+
+.informations img {
+  margin-top: 60px;
+  margin-bottom: 40px;
+  width: 150px;
+  height: auto;
 }
