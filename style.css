@@ -104,10 +104,10 @@ body {
 .c-about    { --w: 6;  background: #f85f13; color: #a10684; }
 .c-mail     { --w: 5;  background: #45b83b; color: #fff; }
 .c-in       { --w: 9;  background: #55c1f0; color: #353d91; }
-.c-ig       { --w: 3;  background: #353d91; color: #e6007e; }
+.c-ig       { --w: 3;  background: hsl(235, 46%, 39%); color: #e6007e; }
 .c-projects { --w: 12; background: #353d91; color: #45b83b; }
 .c-photo    { --w: 11; background: #e6007e; color: #ffed00; }
-.c-graphic  { --w: 14; background: #a10684; color: #24cec3; }
+.c-graphic  { --w: 14; background: #fff; color: #24cec3; }
 
 /* Ligne 3 */
 .tagline {
